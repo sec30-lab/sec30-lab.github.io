@@ -1,0 +1,34 @@
+@font-face{font-family:pixel;src:url(Galmuri11-Bold.ttf);font-display:swap}
+*{box-sizing:border-box}
+html{background:#100b16;color:#f3e9d6;font:17px/1.75 system-ui,-apple-system,sans-serif;word-break:keep-all;overflow-wrap:anywhere}
+body{margin:auto;max-width:820px;padding:0 clamp(18px,5vw,48px)}
+a{color:#7fe0c4;text-underline-offset:4px}
+a:focus-visible,summary:focus-visible{outline:3px solid #ffc94d;outline-offset:3px}
+header{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px 24px;padding:20px 0;border-bottom:2px solid #6d4b1f}
+header>a{display:flex;align-items:center;gap:12px;font:20px pixel;color:#ffd46b;text-decoration:none}
+header img{border-radius:10px}
+nav{display:flex;gap:20px;font-size:15px}
+nav a{color:#d9cbb4;text-decoration:none;padding:8px 0}
+nav a[aria-current]{color:#ffd46b;border-bottom:2px solid #ffd46b}
+h1{font:clamp(26px,6vw,40px)/1.35 pixel;color:#ffe7ac;margin:36px 0 12px}
+h2{font:22px/1.4 pixel;color:#ffd46b;margin:52px 0 14px}
+h3{font:17px/1.5 pixel;color:#f3e9d6;margin:28px 0 4px}
+p,li{color:#d6c9b6}
+ul{padding-left:20px}
+.lead{color:#f3e9d6;font-size:18px}
+.key{display:block;width:100%;height:auto;margin-top:24px;border:2px solid #6d4b1f}
+.shots{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:28px 0 0;padding:0;list-style:none}
+.shots img{display:block;width:100%;height:auto;border:2px solid #4a3350}
+.shots li{font-size:15px;line-height:1.55}
+.shots b{display:block;margin-top:10px;color:#ffe7ac}
+details{border-top:1px solid #43304a}
+details:last-of-type{border-bottom:1px solid #43304a}
+summary{cursor:pointer;font-weight:700;padding:16px 32px 16px 0;position:relative;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";position:absolute;right:6px;color:#ffd46b}
+details[open] summary:after{content:"−"}
+details p{margin:0 0 18px}
+.sum{background:#1d1426;border-left:4px solid #c22f45;padding:16px 20px;margin:24px 0}
+.sum ul{margin:0}
+footer{margin-top:64px;border-top:2px solid #6d4b1f;padding:24px 0 56px;font-size:14px;color:#b5a78f}
+@media(max-width:560px){html{font-size:16px}.shots{grid-template-columns:1fr}.shots li{display:grid;grid-template-columns:42% 1fr;gap:14px;align-items:start}.shots b{margin-top:0}h2{margin-top:40px}}
